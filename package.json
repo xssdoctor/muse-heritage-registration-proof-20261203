@@ -1,0 +1,12 @@
+{
+  "name": "heritage-registration-card-proof-20261203",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bun ./build.mjs"
+  },
+  "dependencies": {
+    "heritage-registration-card-runtime": "1.0.0"
+  }
+}
