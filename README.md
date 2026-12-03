@@ -1,11 +1,10 @@
 # Heritage Registration Card Proof
 
-This source snapshot builds the static registration-card proof used by the
-heritage venue archive.
+This pinned source snapshot is the archive's registration-card layout proof.
 
-```sh
-bun install
-bun run build
-```
-
-The generated page is written to `dist/index.html`.
+| Field | Value |
+| --- | --- |
+| Preview type | Private static page |
+| Generated page | `dist/index.html` |
+| Review fields | Page title, heading, and body |
+| Publication state | Private / not published |
